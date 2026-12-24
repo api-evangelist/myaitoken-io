@@ -1,4 +1,4 @@
-# MyAI
+# MyAi Network
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,156 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MyAI is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://myaitoken.io/
+MyAi Network (operated by Infinihash LLC, Detroit, Michigan) runs an OpenAI-compatible AI inference API and a done-for-you podcast and back-catalog transcription service on a network of independently owned GPUs. Developers get API keys with flat per-job pricing by model size, batch transcription and Whisper-style audio endpoints, and an ADK; GPU owners can run a provider node and earn payouts in USD or USDT. Its 'tokens' are AI tokens, not a cryptocurrency.
+
+**Areas:** Company · Artificial Intelligence · AI Inference · OpenAI Compatible · GPU · Transcription · Speech To Text · Decentralized Compute
+
+## MyAi Network on APIs.io
+
+Everything profiled for MyAi Network is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/myaitoken-io/](https://apis.io/providers/myaitoken-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [MyAi Network Billing API](https://apis.io/apis/myaitoken-io/myaitoken-io-billing-api/) — Prices, quotes, balance and checkout (USD)
+- [MyAi Network Confirm API](https://apis.io/apis/myaitoken-io/myaitoken-io-confirm-api/) — The Confirm API from MyAi Network, for confirm.
+- [MyAi Network Healthz API](https://apis.io/apis/myaitoken-io/myaitoken-io-healthz-api/) — The Healthz API from MyAi Network, for healthz.
+- [MyAi Network Incidents API](https://apis.io/apis/myaitoken-io/myaitoken-io-incidents-api/) — The Incidents API from MyAi Network, for incidents.
+- [MyAi Network Incidents.json API](https://apis.io/apis/myaitoken-io/myaitoken-io-incidents-json-api/) — The Incidents.json API from MyAi Network, for incidents.json.
+- [MyAi Network Inference API](https://apis.io/apis/myaitoken-io/myaitoken-io-inference-api/) — Submit and manage AI inference jobs
+- [MyAi Network Keys API](https://apis.io/apis/myaitoken-io/myaitoken-io-keys-api/) — Free trial keys
+- [MyAi Network KYT (Infinihash) API](https://apis.io/apis/myaitoken-io/myaitoken-io-kyt-infinihash-api/) — The KYT (Infinihash) API from MyAi Network, for kyt (infinihash).
+- [MyAi Network Status.infinihash.com API](https://apis.io/apis/myaitoken-io/myaitoken-io-status-infinihash-com-api/) — The Status.infinihash.com API from MyAi Network, for status.infinihash.com.
+- [MyAi Network Status.json API](https://apis.io/apis/myaitoken-io/myaitoken-io-status-json-api/) — The Status.json API from MyAi Network, for status.json.
+- [MyAi Network Subscribe API](https://apis.io/apis/myaitoken-io/myaitoken-io-subscribe-api/) — The Subscribe API from MyAi Network, for subscribe.
+- [MyAi Network Transcription API](https://apis.io/apis/myaitoken-io/myaitoken-io-transcription-api/) — Batch audio transcription
+- [MyAi Network Unsubscribe API](https://apis.io/apis/myaitoken-io/myaitoken-io-unsubscribe-api/) — The Unsubscribe API from MyAi Network, for unsubscribe.
+- [MyAi Network Chat Completions API](https://apis.io/apis/myaitoken-io/myaitoken-io-chat-completions-api/) — The Chat Completions API from MyAi Network, for chat completions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [MyAi Network Agentic Access](https://apis.io/agentic-access/myaitoken-io/myaitoken-io-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [SubscribeBody](https://apis.io/schemas/myaitoken-io/myaitoken-io-subscribe-body/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Myaitoken Io Context](https://apis.io/jsonld/myaitoken-io/myaitoken-io-context/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [MyAi Network Openapi Overlay](https://apis.io/overlays/myaitoken-io/myaitoken-io-openapi-overlay/)
+- [MyAi Network Status Overlay](https://apis.io/overlays/myaitoken-io/myaitoken-io-status-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MyAi Network API Rules](https://apis.io/rules/myaitoken-io/myaitoken-io-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MyAi Network Authentication](https://apis.io/security/myaitoken-io/myaitoken-io-authentication/)
+- [MyAi Network Domain Security](https://apis.io/security/myaitoken-io/myaitoken-io-domain-security/)
+- [MyAi Network Trust Center](https://apis.io/security/myaitoken-io/myaitoken-io-trust-center/)
+- [MyAi Network Vulnerability Disclosure](https://apis.io/security/myaitoken-io/myaitoken-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [MyAi Network Plans Pricing](https://apis.io/plans/myaitoken-io/myaitoken-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [MyAi Network Rate Limits](https://apis.io/rate-limits/myaitoken-io/myaitoken-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://myaitoken.io/)
+- [Documentation](https://myaitoken.io/docs)
+- [Getting started](https://myaitoken.io/start)
+- [Pricing](https://myaitoken.io/pricing)
+- [Support](https://support.infinihash.com)
+- [Blog](https://myaitoken.io/blog)
+- [Security](https://myaitoken.io/security)
+- [Compliance](https://myaitoken.io/trust)
+- [Terms of service](https://myaitoken.io/terms)
+- [Privacy policy](https://myaitoken.io/privacy)
+- [GitHub](https://github.com/Infinihash)
+- [Status](https://status.myaitoken.io/)
+
+## API Evangelist rating
+
+**Kin Score 70.0** — exemplar · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.3 |
+| Contract quality | 48.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 60.0 |
+| Developer ergonomics | 61.2 |
+| Access clarity | 88.9 |
+
+**Agent readiness 57.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/myaitoken-io/](https://apis.io/providers/myaitoken-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MyAi Network: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/myaitoken-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
